@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased] - 2026-06-29
+
+### Fixed
+- Bumped `PyICU` requirement from `>=2.11` to `>=2.16` to support ICU 78.x (PyICU 2.15.x
+  only supports up to ICU major version 77; the host now ships ICU 78.3).
+- CI workflow (`push.yml`): added `sudo apt-get install -y libicu-dev pkg-config` step so
+  the ICU C library is present before `pip install PyICU` attempts to compile the extension.
+- CI workflow: replaced `uv run pytest` with `python -m pytest` to avoid venv isolation
+  issues when packages were installed `--system`.
+
+### Changed
+- `mkdocs.yml`: added `docs_dir: src_docs` so MkDocs reads from the correct source tree.
+
+### Added
+- Documentation stubs for all pages referenced in `mkdocs.yml` nav that were missing:
+  `api/format.md`, `examples/multilingual-sorting.md`, `examples/text-processing.md`,
+  `examples/script-conversion.md`, `examples/locale-aware-apps.md`,
+  `development/contributing.md`, `development/architecture.md`, `development/testing.md`,
+  `development/building.md`, `development/releasing.md`,
+  `about/index.md`, `about/license.md`, `about/acknowledgments.md`.
+
 ## [Unreleased] - v1.0.0-alpha - 2025-01-26
 
 ### Current Session - 2025-01-26 - Codebase Analysis & Streamlining

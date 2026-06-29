@@ -5,6 +5,7 @@ site_author: UICU Contributors
 site_url: https://github.com/twardoch/uicu
 repo_url: https://github.com/twardoch/uicu
 repo_name: twardoch/uicu
+docs_dir: src_docs
 edit_uri: edit/main/src_docs/
 
 theme:

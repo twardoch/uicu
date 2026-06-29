@@ -22,14 +22,28 @@ A Pythonic wrapper around PyICU with supplementary Unicode functionality from fo
 
 ## Installation
 
-```bash
-pip install uicu
-```
+UICU wraps [PyICU](https://gitlab.pyicu.org/main/pyicu), which requires the **ICU C library** to be installed on your system before `pip install uicu`.
+
+=== "macOS"
+    ```bash
+    brew install icu4c
+    export PKG_CONFIG_PATH="/opt/homebrew/opt/icu4c/lib/pkgconfig"
+    pip install uicu
+    ```
+
+=== "Ubuntu / Debian"
+    ```bash
+    sudo apt-get install libicu-dev pkg-config
+    pip install uicu
+    ```
+
+=== "Other"
+    Install ICU 67+ development headers for your platform, then `pip install uicu`.
 
 ### Dependencies
 
 - Python 3.10+
-- PyICU 2.11+
+- PyICU 2.16+ (requires ICU 67–78)
 - fontTools[unicode] 4.38.0+ (for enhanced Unicode data)
 
 ## Quick Start

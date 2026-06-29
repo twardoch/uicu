@@ -43,7 +43,7 @@ classifiers = [
 ]
 
 dependencies = [
-    'PyICU>=2.11',
+    'PyICU>=2.16',
     'fontTools[unicode]>=4.38.0',
 ]
 
