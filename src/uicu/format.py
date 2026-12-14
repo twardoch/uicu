@@ -154,9 +154,10 @@ class DateTimeFormatter:
         # Handle timezone
         if tz:
             # Explicit timezone provided
-            if tz == 'UTC' and dt.tzinfo is None:
+            if tz == "UTC" and dt.tzinfo is None:
                 # Add UTC timezone to naive datetime
                 from datetime import timezone as pytz
+
                 dt = dt.replace(tzinfo=pytz.utc)
             icu_tz = icu.TimeZone.createTimeZone(tz)
             cal.setTimeZone(icu_tz)

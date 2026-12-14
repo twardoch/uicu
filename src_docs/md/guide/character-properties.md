@@ -561,11 +561,11 @@ print(f"Scripts in {len(large_text)} characters: {scripts}")
 Now that you understand character properties:
 
 1. **[Locale Management](locale-management.md)** - Handle international text
-2. **[Text Collation](text-collation.md)** - Sort and compare text properly  
-3. **[Text Segmentation](text-segmentation.md)** - Break text at proper boundaries
-4. **[API Reference](../api/char.md)** - Complete Char class documentation
+1. **[Text Collation](text-collation.md)** - Sort and compare text properly
+1. **[Text Segmentation](text-segmentation.md)** - Break text at proper boundaries
+1. **[API Reference](../api/char.md)** - Complete Char class documentation
 
 !!! tip "Character Caching"
-    UICU automatically caches `Char` instances for better performance. Creating multiple `Char` objects for the same character is efficient.
+UICU automatically caches `Char` instances for better performance. Creating multiple `Char` objects for the same character is efficient.
 
 Ready to explore locale-aware text processing? Continue to [Locale Management](locale-management.md)!

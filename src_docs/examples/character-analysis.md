@@ -584,12 +584,13 @@ for text in test_cases:
 These examples demonstrate:
 
 1. **Character Property Analysis** - Exploring Unicode character properties
-2. **Script Detection** - Identifying and analyzing writing systems
-3. **Security Scanning** - Detecting potential security issues in text
-4. **Normalization** - Understanding Unicode normalization forms
-5. **Practical Counting** - User-friendly character counting
+1. **Script Detection** - Identifying and analyzing writing systems
+1. **Security Scanning** - Detecting potential security issues in text
+1. **Normalization** - Understanding Unicode normalization forms
+1. **Practical Counting** - User-friendly character counting
 
 For more examples, see:
+
 - [Text Processing](text-processing.md) - Text segmentation examples
 - [Multilingual Sorting](multilingual-sorting.md) - Locale-aware sorting
 - [Script Conversion](script-conversion.md) - Transliteration examples

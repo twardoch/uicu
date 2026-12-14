@@ -3,8 +3,10 @@
 A Pythonic wrapper around PyICU with supplementary Unicode functionality from fontTools.unicodedata.
 
 <!-- badges-begin -->
+
 [![PyPI - Version](https://img.shields.io/pypi/v/uicu.svg)](https://pypi.org/project/uicu)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/uicu.svg)](https://pypi.org/project/uicu)
+
 <!-- badges-end -->
 
 ## Overview
@@ -25,20 +27,13 @@ A Pythonic wrapper around PyICU with supplementary Unicode functionality from fo
 UICU wraps [PyICU](https://gitlab.pyicu.org/main/pyicu), which requires the **ICU C library** to be installed on your system before `pip install uicu`.
 
 === "macOS"
-    ```bash
-    brew install icu4c
-    export PKG_CONFIG_PATH="/opt/homebrew/opt/icu4c/lib/pkgconfig"
-    pip install uicu
-    ```
+`bash     brew install icu4c     export PKG_CONFIG_PATH="/opt/homebrew/opt/icu4c/lib/pkgconfig"     pip install uicu     `
 
 === "Ubuntu / Debian"
-    ```bash
-    sudo apt-get install libicu-dev pkg-config
-    pip install uicu
-    ```
+`bash     sudo apt-get install libicu-dev pkg-config     pip install uicu     `
 
 === "Other"
-    Install ICU 67+ development headers for your platform, then `pip install uicu`.
+Install ICU 67+ development headers for your platform, then `pip install uicu`.
 
 ### Dependencies
 
@@ -212,11 +207,11 @@ print(uicu.detect_script('Привет'))     # 'Cyrl'
 `uicu` follows these principles:
 
 1. **Pythonic**: Natural Python idioms, not C++ style
-2. **Unicode-first**: Seamless handling of all Unicode text
-3. **Locale-aware**: Respect cultural and linguistic differences
-4. **Performance**: Efficient ICU algorithms under the hood
-5. **Compatibility**: Works with Python's built-in string types
-6. **Fallbacks**: Graceful degradation when optional features unavailable
+1. **Unicode-first**: Seamless handling of all Unicode text
+1. **Locale-aware**: Respect cultural and linguistic differences
+1. **Performance**: Efficient ICU algorithms under the hood
+1. **Compatibility**: Works with Python's built-in string types
+1. **Fallbacks**: Graceful degradation when optional features unavailable
 
 ## Development Status
 
@@ -225,8 +220,9 @@ print(uicu.detect_script('Привет'))     # 'Cyrl'
 `uicu` v1.0 focuses on delivering fast, reliable, essential Unicode operations. All shipped features are 100% functional and thoroughly tested.
 
 **Core Features (Production Ready):**
+
 - ✅ **Unicode Character Properties** - Complete character analysis with fontTools integration
-- ✅ **Locale Management** - BCP 47 compliant locale handling with factory patterns  
+- ✅ **Locale Management** - BCP 47 compliant locale handling with factory patterns
 - ✅ **Collation & Sorting** - Culture-aware string comparison with customizable strength
 - ✅ **Text Segmentation** - Grapheme, word, sentence, and line break detection
 - ✅ **Transliteration** - Script conversion and text transformation
@@ -234,12 +230,14 @@ print(uicu.detect_script('Привет'))     # 'Cyrl'
 - ✅ **Script Detection** - Automatic detection of writing systems
 
 **Performance Metrics:**
-- 🚀 Import time: **16.9ms** (target: <100ms)
-- 📦 Package size: **96KB** source (target: <100KB)  
+
+- 🚀 Import time: **16.9ms** (target: \<100ms)
+- 📦 Package size: **96KB** source (target: \<100KB)
 - 📊 Code size: 2,418 lines (close to 2000 target)
 - ⚡ Minimal PyICU overhead for maximum performance
 
 **Code Quality:**
+
 - 🧹 Reduced from 26 to 1 linting error (only module name warning)
 - 🔍 Simplified exception handling - ICU errors provide better context
 - 🏗️ Consolidated validation code with shared utilities
@@ -247,6 +245,7 @@ print(uicu.detect_script('Привет'))     # 'Cyrl'
 - 📝 Streamlined docstrings by 40% while keeping clarity
 
 **Coming in v2.0:**
+
 - Number formatting (decimal, currency, percent, scientific)
 - List formatting with locale-appropriate conjunctions
 - Message formatting with plural/gender support
@@ -265,18 +264,19 @@ python examples/uicu_demo.py
 ```
 
 This demo includes:
+
 1. Unicode character exploration with properties
-2. Culture-aware multilingual name sorting
-3. Text segmentation (graphemes, words, sentences)
-4. Script conversion and transliteration
-5. Locale-aware date/time formatting
-6. Smart numeric vs lexical sorting
-7. Unicode text transformations
-8. Automatic script detection
-9. Thai word segmentation
-10. Emoji and complex grapheme handling
-11. Case-sensitive sorting control
-12. Bidirectional text analysis
+1. Culture-aware multilingual name sorting
+1. Text segmentation (graphemes, words, sentences)
+1. Script conversion and transliteration
+1. Locale-aware date/time formatting
+1. Smart numeric vs lexical sorting
+1. Unicode text transformations
+1. Automatic script detection
+1. Thai word segmentation
+1. Emoji and complex grapheme handling
+1. Case-sensitive sorting control
+1. Bidirectional text analysis
 
 ## Development
 

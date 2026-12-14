@@ -65,6 +65,7 @@ for char, desc in test_chars:
 ### Category Groups
 
 Categories follow a two-letter system:
+
 - First letter: Major category (L=Letter, N=Number, etc.)
 - Second letter: Subcategory (u=uppercase, d=decimal, etc.)
 
@@ -206,6 +207,7 @@ for text in bidi_samples:
 ### Bidirectional Categories
 
 Common bidirectional categories:
+
 - `L`: Strong left-to-right
 - `R`: Strong right-to-left
 - `AL`: Arabic letter (right-to-left)
@@ -490,9 +492,9 @@ for text in test_strings:
 ## Performance Tips
 
 1. **Cache Char objects** when analyzing the same character repeatedly
-2. **Use functional API** for one-off property access: `uicu.name('A')`
-3. **Batch operations** when analyzing multiple characters
-4. **Check category prefix** instead of full category when appropriate
+1. **Use functional API** for one-off property access: `uicu.name('A')`
+1. **Batch operations** when analyzing multiple characters
+1. **Check category prefix** instead of full category when appropriate
 
 ```python
 # Performance comparison

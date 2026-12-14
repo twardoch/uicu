@@ -1,4 +1,4 @@
-# uicu._utils
+# uicu.\_utils
 
 Internal utilities module (private API).
 
@@ -7,6 +7,7 @@ This module contains internal utility functions used by UICU. These functions ar
 ## Overview
 
 The `_utils` module provides:
+
 - Locale conversion utilities
 - Performance optimization through caching
 - Shared helper functions
@@ -17,7 +18,7 @@ The `_utils` module provides:
 
 ### `ensure_locale`
 
-::: uicu._utils.ensure_locale
+::: uicu.\_utils.ensure_locale
 
 ## Cached ICU Object Creation
 
@@ -80,9 +81,9 @@ for i in range(1000):
 This module is internal because:
 
 1. **Implementation Details**: The caching strategy may change
-2. **ICU Dependency**: Direct ICU object handling
-3. **API Stability**: Public API provides stable interfaces
-4. **Type Safety**: Public API provides better type checking
+1. **ICU Dependency**: Direct ICU object handling
+1. **API Stability**: Public API provides stable interfaces
+1. **Type Safety**: Public API provides better type checking
 
 ## Using Public API Instead
 
@@ -141,13 +142,14 @@ graph TD
 If you're contributing to UICU:
 
 1. **Maintain Cache Consistency**: Don't modify cached objects
-2. **Thread Safety**: Cached objects should be read-only
-3. **Memory Limits**: Keep cache sizes reasonable
-4. **Clear Documentation**: Document any new utilities
+1. **Thread Safety**: Cached objects should be read-only
+1. **Memory Limits**: Keep cache sizes reasonable
+1. **Clear Documentation**: Document any new utilities
 
 ## Future Considerations
 
 The internal utilities may be expanded to include:
+
 - Additional caching strategies
 - Performance monitoring
 - Memory management utilities

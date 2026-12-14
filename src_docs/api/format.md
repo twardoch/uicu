@@ -14,8 +14,8 @@ This module provides Unicode-standard formatting for dates, times, numbers, and 
 
 ### `format_date`
 
-::: uicu.format.format_date
+`uicu.format.format_date` is not available in the current implementation. See the implemented members on this page.
 
 ### `format_datetime`
 
-::: uicu.format.format_datetime
+`uicu.format.format_date` is not available in the current implementation. See the implemented members on this page.time

@@ -8,7 +8,6 @@ repo_name: twardoch/uicu
 edit_uri: edit/main/src_docs/md/
 docs_dir: md
 site_dir: ../docs
-
 theme:
   name: material
   language: en
@@ -49,7 +48,6 @@ theme:
     code: Roboto Mono
   icon:
     repo: fontawesome/brands/github
-
 extra:
   version:
     provider: mike
@@ -58,10 +56,8 @@ extra:
       link: https://github.com/twardoch/uicu
     - icon: fontawesome/brands/python
       link: https://pypi.org/project/uicu/
-
 extra_css:
   - stylesheets/extra.css
-
 markdown_extensions:
   - abbr
   - admonition
@@ -99,7 +95,6 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.tilde
-
 plugins:
   - search:
       lang: en
@@ -127,35 +122,34 @@ plugins:
       type: iso_date
   - minify:
       minify_html: true
-
 nav:
   - Home:
-    - index.md
-    - getting-started.md
-    - installation.md
+      - index.md
+      - getting-started.md
+      - installation.md
   - User Guide:
-    - guide/index.md
-    - guide/unicode-basics.md
-    - guide/character-properties.md
-    - guide/locale-management.md
-    - guide/text-collation.md
-    - guide/text-segmentation.md
-    - guide/transliteration.md
-    - guide/date-time-formatting.md
-    - guide/best-practices.md
+      - guide/index.md
+      - guide/unicode-basics.md
+      - guide/character-properties.md
+      - guide/locale-management.md
+      - guide/text-collation.md
+      - guide/text-segmentation.md
+      - guide/transliteration.md
+      - guide/date-time-formatting.md
+      - guide/best-practices.md
   - API Reference:
-    - api/index.md
-    - api/char.md
-    - api/locale.md
-    - api/collate.md
-    - api/segment.md
-    - api/translit.md
-    - api/exceptions.md
-    - api/utils.md
+      - api/index.md
+      - api/char.md
+      - api/locale.md
+      - api/collate.md
+      - api/segment.md
+      - api/translit.md
+      - api/exceptions.md
+      - api/utils.md
   - Examples:
-    - examples/index.md
-    - examples/character-analysis.md
+      - examples/index.md
+      - examples/character-analysis.md
   - Development:
-    - development/index.md
+      - development/index.md
   - Changelog:
-    - changelog.md
+      - changelog.md

@@ -5,6 +5,7 @@ UICU provides locale-aware date and time formatting that respects cultural conve
 ## Understanding Date/Time Formatting
 
 Different cultures format dates and times differently:
+
 - **US**: 12/31/2024 (MM/DD/YYYY), 3:30 PM
 - **Europe**: 31.12.2024 (DD.MM.YYYY), 15:30
 - **ISO**: 2024-12-31, 15:30:00
@@ -607,16 +608,17 @@ for dt in test_times:
 ## Best Practices
 
 1. **Always specify locale** - Don't rely on system defaults
-2. **Reuse formatters** - They're expensive to create
-3. **Use appropriate styles** - Match user expectations
-4. **Handle timezones properly** - Especially for international apps
-5. **Test with various locales** - Date formats vary significantly
-6. **Consider context** - Different formats for display vs. editing
-7. **Cache formatters** - For high-performance applications
+1. **Reuse formatters** - They're expensive to create
+1. **Use appropriate styles** - Match user expectations
+1. **Handle timezones properly** - Especially for international apps
+1. **Test with various locales** - Date formats vary significantly
+1. **Consider context** - Different formats for display vs. editing
+1. **Cache formatters** - For high-performance applications
 
 ## Future Features (v2.0)
 
 The following features are planned for UICU v2.0:
+
 - Date/time parsing
 - Relative time formatting ("3 days ago")
 - Duration formatting

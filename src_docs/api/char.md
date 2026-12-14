@@ -46,7 +46,7 @@ This module provides comprehensive Unicode character information by combining da
 
 ### `bidirectional_name`
 
-::: uicu.char.bidirectional_name
+`uicu.char.bidirectional_name` is not available in the current implementation. See the implemented members on this page.
 
 ### `combining`
 
@@ -156,9 +156,9 @@ for text in texts:
 
 1. **Object Creation**: Creating `Char` objects has some overhead. For bulk operations, use the module-level functions.
 
-2. **Caching**: Character properties are computed on access and not cached. Store results if you need them multiple times.
+1. **Caching**: Character properties are computed on access and not cached. Store results if you need them multiple times.
 
-3. **fontTools Integration**: When fontTools is available, some operations may be slower but provide more accurate/complete data.
+1. **fontTools Integration**: When fontTools is available, some operations may be slower but provide more accurate/complete data.
 
 ## Error Handling
 
@@ -180,9 +180,9 @@ except uicu.UICUError as e:
 
 1. **Single Characters Only**: The `Char` class only accepts single Unicode code points. For multi-codepoint sequences (like emoji with modifiers), analyze each code point separately.
 
-2. **Script Detection**: The module-level `detect_script()` function (from `__init__.py`) provides basic script detection for entire strings.
+1. **Script Detection**: The module-level `detect_script()` function (from `__init__.py`) provides basic script detection for entire strings.
 
-3. **Property Availability**: Some properties may return `None` if the data is not available in the Unicode database.
+1. **Property Availability**: Some properties may return `None` if the data is not available in the Unicode database.
 
 ## See Also
 

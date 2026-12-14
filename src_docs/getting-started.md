@@ -14,23 +14,29 @@ Before installing UICU, ensure you have:
 
 === "pip"
 
-    ```bash
-    pip install uicu
-    ```
+````
+```bash
+pip install uicu
+```
+````
 
 === "uv"
 
-    ```bash
-    uv pip install uicu
-    ```
+````
+```bash
+uv pip install uicu
+```
+````
 
 === "From Source"
 
-    ```bash
-    git clone https://github.com/twardoch/uicu.git
-    cd uicu
-    pip install -e .
-    ```
+````
+```bash
+git clone https://github.com/twardoch/uicu.git
+cd uicu
+pip install -e .
+```
+````
 
 ## First Steps
 

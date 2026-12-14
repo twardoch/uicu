@@ -7,7 +7,7 @@ This document describes the comprehensive build and release system for the `uicu
 ## Key Features
 
 - ✅ **Git-tag-based semversioning** with hatch-vcs
-- ✅ **Comprehensive test suite** with 99% pass rate  
+- ✅ **Comprehensive test suite** with 99% pass rate
 - ✅ **Local development scripts** for build, test, and release
 - ✅ **GitHub Actions CI/CD** with multiplatform testing
 - ✅ **Automated releases** on git tags
@@ -57,19 +57,19 @@ make ci
 
 ### Available Make Commands
 
-| Command | Description |
-|---------|-------------|
-| `make setup-dev` | Set up development environment with UV |
-| `make test` | Run test suite |
-| `make test-cov` | Run tests with coverage |
-| `make test-parallel` | Run tests in parallel |
-| `make lint` | Run linting |
-| `make format` | Format code |
-| `make type-check` | Run type checking |
-| `make build` | Build Python package |
-| `make binary` | Build binary executable |
-| `make clean` | Clean build artifacts |
-| `make ci` | Run CI-like checks locally |
+| Command              | Description                            |
+| -------------------- | -------------------------------------- |
+| `make setup-dev`     | Set up development environment with UV |
+| `make test`          | Run test suite                         |
+| `make test-cov`      | Run tests with coverage                |
+| `make test-parallel` | Run tests in parallel                  |
+| `make lint`          | Run linting                            |
+| `make format`        | Format code                            |
+| `make type-check`    | Run type checking                      |
+| `make build`         | Build Python package                   |
+| `make binary`        | Build binary executable                |
+| `make clean`         | Clean build artifacts                  |
+| `make ci`            | Run CI-like checks locally             |
 
 ### Development Scripts
 
@@ -89,6 +89,7 @@ Comprehensive script that handles the complete build and test pipeline:
 ```
 
 **Features:**
+
 - Automatic UV installation and environment setup
 - Code quality checks (ruff, mypy)
 - Test execution with optional coverage and parallel execution
@@ -113,6 +114,7 @@ Automated release management with git-tag-based versioning:
 ```
 
 **Features:**
+
 - Git repository validation
 - Version validation (semantic versioning)
 - Automated testing before release
@@ -130,6 +132,7 @@ Creates standalone executable binaries:
 ```
 
 **Features:**
+
 - CLI entry point creation
 - PyInstaller-based binary building
 - Binary testing and validation
@@ -202,15 +205,16 @@ Weekly testing of binary builds:
 
 ### Supported Platforms
 
-| Platform | CI Testing | Binary Building | ICU Installation |
-|----------|------------|-----------------|------------------|
-| Linux (Ubuntu) | ✅ | ✅ | `apt-get install libicu-dev` |
-| macOS | ✅ | ✅ | `brew install icu4c` |
-| Windows | ✅ | ✅ | `vcpkg install icu` |
+| Platform       | CI Testing | Binary Building | ICU Installation             |
+| -------------- | ---------- | --------------- | ---------------------------- |
+| Linux (Ubuntu) | ✅         | ✅              | `apt-get install libicu-dev` |
+| macOS          | ✅         | ✅              | `brew install icu4c`         |
+| Windows        | ✅         | ✅              | `vcpkg install icu`          |
 
 ### Platform-Specific Configurations
 
 #### Linux
+
 ```yaml
 - name: Install ICU dependencies (Ubuntu)
   run: |
@@ -219,6 +223,7 @@ Weekly testing of binary builds:
 ```
 
 #### macOS
+
 ```yaml
 - name: Install ICU dependencies (macOS)
   run: |
@@ -227,6 +232,7 @@ Weekly testing of binary builds:
 ```
 
 #### Windows
+
 ```yaml
 - name: Install ICU dependencies (Windows)
   run: |
@@ -262,9 +268,9 @@ uicu collate "en-US" "café" "cafe"  # café > cafe
 ### Binary Installation
 
 1. **Download**: Get the binary from GitHub releases
-2. **Extract**: Unpack the tar.gz archive
-3. **Install**: Move to `/usr/local/bin` or add to PATH
-4. **Verify**: Run `uicu --version`
+1. **Extract**: Unpack the tar.gz archive
+1. **Install**: Move to `/usr/local/bin` or add to PATH
+1. **Verify**: Run `uicu --version`
 
 ## Package Distribution
 
@@ -353,11 +359,11 @@ git push origin v1.0.0
 ### 3. Automated Pipeline
 
 1. **GitHub Actions** detects tag
-2. **Testing** runs across all platforms
-3. **Binary Building** creates executables
-4. **PyPI Publishing** uploads packages
-5. **GitHub Release** creates release page
-6. **Notifications** sent to maintainers
+1. **Testing** runs across all platforms
+1. **Binary Building** creates executables
+1. **PyPI Publishing** uploads packages
+1. **GitHub Release** creates release page
+1. **Notifications** sent to maintainers
 
 ### 4. Post-Release
 
@@ -395,9 +401,9 @@ git push origin v1.0.0
 ### Common Issues
 
 1. **ICU Installation**: Platform-specific ICU setup
-2. **Binary Size**: PyInstaller optimization
-3. **Test Failures**: Platform-specific test issues
-4. **Release Failures**: Git tag and permissions
+1. **Binary Size**: PyInstaller optimization
+1. **Test Failures**: Platform-specific test issues
+1. **Release Failures**: Git tag and permissions
 
 ### Debug Commands
 

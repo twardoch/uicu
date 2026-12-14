@@ -119,13 +119,13 @@ pip install uicu
 If pip fails, install ICU manually:
 
 1. Download ICU binaries from [ICU releases](https://github.com/unicode-org/icu/releases)
-2. Extract to `C:\icu`
-3. Set environment variables:
+1. Extract to `C:\icu`
+1. Set environment variables:
    ```cmd
    set ICU_ROOT=C:\icu
    set PATH=%PATH%;C:\icu\bin64
    ```
-4. Install UICU:
+1. Install UICU:
    ```bash
    pip install uicu
    ```
@@ -212,6 +212,7 @@ print(f"Locale: {locale.display_name}")
 ```
 
 Expected output:
+
 ```
 UICU version: 0.1.0
 Character info: LATIN CAPITAL LETTER A (Lu)
@@ -229,6 +230,7 @@ Locale: English (United States)
 #### "ICU library not found"
 
 **Linux/macOS Solution**:
+
 ```bash
 # Find ICU installation
 pkg-config --modversion icu-uc
@@ -239,13 +241,14 @@ export PKG_CONFIG_PATH="/usr/local/lib/pkgconfig:$PKG_CONFIG_PATH"
 ```
 
 **Windows Solution**:
+
 ```cmd
 # Ensure ICU is in PATH
 echo %PATH%
 # Should include ICU bin directory
 ```
 
-#### "ImportError: No module named '_icu'"
+#### "ImportError: No module named '\_icu'"
 
 This indicates PyICU installation failed. Try:
 
@@ -274,7 +277,7 @@ chcp 65001
 ### Version Compatibility
 
 | UICU Version | Python Version | PyICU Version | ICU Version |
-|--------------|----------------|---------------|-------------|
+| ------------ | -------------- | ------------- | ----------- |
 | 0.1.x        | 3.8+           | 2.11+         | 71+         |
 | 0.2.x        | 3.9+           | 2.12+         | 72+         |
 
@@ -373,8 +376,8 @@ pip uninstall PyICU
 If you encounter installation issues:
 
 1. **Check the [Troubleshooting](#troubleshooting) section above**
-2. **Search [GitHub Issues](https://github.com/twardoch/uicu/issues)**
-3. **Create a new issue** with:
+1. **Search [GitHub Issues](https://github.com/twardoch/uicu/issues)**
+1. **Create a new issue** with:
    - Your operating system and version
    - Python version (`python --version`)
    - Complete error message
@@ -385,8 +388,8 @@ If you encounter installation issues:
 After successful installation:
 
 1. **[Getting Started](getting-started.md)** - Your first UICU operations
-2. **[Unicode Basics](guide/unicode-basics.md)** - Understanding Unicode fundamentals
-3. **[Examples](examples/index.md)** - Real-world usage examples
+1. **[Unicode Basics](guide/unicode-basics.md)** - Understanding Unicode fundamentals
+1. **[Examples](examples/index.md)** - Real-world usage examples
 
 !!! success "Installation Complete"
-    You're ready to start using UICU! Try the [Getting Started](getting-started.md) guide for your first Unicode operations.
+You're ready to start using UICU! Try the [Getting Started](getting-started.md) guide for your first Unicode operations.

@@ -8,21 +8,14 @@ Thank you for helping improve UICU!
 - **ICU library** — UICU wraps PyICU, which requires the C ICU library.
 
 === "macOS"
-    ```bash
-    brew install icu4c
-    export PKG_CONFIG_PATH="/opt/homebrew/opt/icu4c/lib/pkgconfig"
-    ```
+`bash     brew install icu4c     export PKG_CONFIG_PATH="/opt/homebrew/opt/icu4c/lib/pkgconfig"     `
 
 === "Ubuntu/Debian"
-    ```bash
-    sudo apt-get install libicu-dev pkg-config
-    ```
+`bash     sudo apt-get install libicu-dev pkg-config     `
 
 === "Windows"
-    Install ICU via [vcpkg](https://github.com/microsoft/vcpkg):
-    ```powershell
-    vcpkg install icu
-    ```
+Install ICU via [vcpkg](https://github.com/microsoft/vcpkg):
+`powershell     vcpkg install icu     `
 
 - **uv** — fast Python package manager: `pip install uv`
 
@@ -58,7 +51,7 @@ mypy src/uicu
 ## Pull requests
 
 1. Fork the repo and create a feature branch.
-2. Write tests for new behaviour.
-3. Run the full test suite — all tests must pass.
-4. Update `CHANGELOG.md` under `Unreleased`.
-5. Open a PR with a clear description of what changed and why.
+1. Write tests for new behaviour.
+1. Run the full test suite — all tests must pass.
+1. Update `CHANGELOG.md` under `Unreleased`.
+1. Open a PR with a clear description of what changed and why.

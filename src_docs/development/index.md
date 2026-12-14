@@ -5,6 +5,7 @@ This section covers development practices, architecture, and contribution guidel
 ## Overview
 
 UICU is built with modern Python development practices:
+
 - **Type Safety**: Full type annotations throughout
 - **Testing**: Comprehensive test suite with pytest
 - **Code Quality**: Enforced with ruff, black, and mypy
@@ -15,45 +16,45 @@ UICU is built with modern Python development practices:
 
 <div class="grid cards" markdown>
 
--   :material-hand-heart:{ .lg .middle } **[Contributing](contributing.md)**
+- :material-hand-heart:{ .lg .middle } **[Contributing](contributing.md)**
 
-    ---
+  ______________________________________________________________________
 
-    How to contribute code, documentation, and bug reports to UICU
+  How to contribute code, documentation, and bug reports to UICU
 
-    [:octicons-arrow-right-24: Contribution guide](contributing.md)
+  [:octicons-arrow-right-24: Contribution guide](contributing.md)
 
--   :material-layers:{ .lg .middle } **[Architecture](architecture.md)**
+- :material-layers:{ .lg .middle } **[Architecture](architecture.md)**
 
-    ---
+  ______________________________________________________________________
 
-    Understanding UICU's design, module structure, and ICU integration
+  Understanding UICU's design, module structure, and ICU integration
 
-    [:octicons-arrow-right-24: Architecture overview](architecture.md)
+  [:octicons-arrow-right-24: Architecture overview](architecture.md)
 
--   :material-test-tube:{ .lg .middle } **[Testing](testing.md)**
+- :material-test-tube:{ .lg .middle } **[Testing](testing.md)**
 
-    ---
+  ______________________________________________________________________
 
-    Running tests, writing new tests, and maintaining test quality
+  Running tests, writing new tests, and maintaining test quality
 
-    [:octicons-arrow-right-24: Testing guide](testing.md)
+  [:octicons-arrow-right-24: Testing guide](testing.md)
 
--   :material-hammer-wrench:{ .lg .middle } **[Building](building.md)**
+- :material-hammer-wrench:{ .lg .middle } **[Building](building.md)**
 
-    ---
+  ______________________________________________________________________
 
-    Building UICU from source, creating wheels, and packaging
+  Building UICU from source, creating wheels, and packaging
 
-    [:octicons-arrow-right-24: Build instructions](building.md)
+  [:octicons-arrow-right-24: Build instructions](building.md)
 
--   :material-package-up:{ .lg .middle } **[Releasing](releasing.md)**
+- :material-package-up:{ .lg .middle } **[Releasing](releasing.md)**
 
-    ---
+  ______________________________________________________________________
 
-    Release process, versioning, and distribution procedures
+  Release process, versioning, and distribution procedures
 
-    [:octicons-arrow-right-24: Release guide](releasing.md)
+  [:octicons-arrow-right-24: Release guide](releasing.md)
 
 </div>
 
@@ -114,12 +115,12 @@ hatch run all
 ### Making Changes
 
 1. **Create a branch**: `git checkout -b feature/your-feature`
-2. **Make changes**: Edit code and add tests
-3. **Run tests**: `hatch run test`
-4. **Check quality**: `hatch run lint`
-5. **Commit**: `git commit -m "feat: add new feature"`
-6. **Push**: `git push origin feature/your-feature`
-7. **Open PR**: Create pull request on GitHub
+1. **Make changes**: Edit code and add tests
+1. **Run tests**: `hatch run test`
+1. **Check quality**: `hatch run lint`
+1. **Commit**: `git commit -m "feat: add new feature"`
+1. **Push**: `git push origin feature/your-feature`
+1. **Open PR**: Create pull request on GitHub
 
 ## Project Structure
 
@@ -149,7 +150,9 @@ uicu/
 ## Development Tools
 
 ### uv (Recommended)
+
 Fast, modern Python package installer:
+
 ```bash
 # Install packages
 uv pip install package-name
@@ -162,7 +165,9 @@ uv venv
 ```
 
 ### Hatch
+
 Build backend and development workflow:
+
 ```bash
 # Enter development shell
 hatch shell
@@ -173,7 +178,9 @@ hatch run lint
 ```
 
 ### pytest
+
 Testing framework with rich features:
+
 ```bash
 # Run with verbose output
 pytest -v
@@ -186,7 +193,9 @@ pytest --pdb
 ```
 
 ### Ruff
+
 Fast Python linter and formatter:
+
 ```bash
 # Check code
 ruff check src/
@@ -201,6 +210,7 @@ ruff format src/
 ## Code Style
 
 UICU follows these conventions:
+
 - **PEP 8** compliant (enforced by ruff)
 - **Black** formatting style
 - **Google-style** docstrings
@@ -209,6 +219,7 @@ UICU follows these conventions:
 - **Path objects** over string paths
 
 Example:
+
 ```python
 from pathlib import Path
 from typing import Optional
@@ -238,9 +249,9 @@ def process_file(path: Path, encoding: str = "utf-8") -> Optional[str]:
 ## Performance Guidelines
 
 1. **Cache Expensive Objects**: ICU objects are expensive to create
-2. **Batch Operations**: Process multiple items together
-3. **Profile First**: Measure before optimizing
-4. **Memory Awareness**: ICU objects can be memory-intensive
+1. **Batch Operations**: Process multiple items together
+1. **Profile First**: Measure before optimizing
+1. **Memory Awareness**: ICU objects can be memory-intensive
 
 ## Documentation Standards
 

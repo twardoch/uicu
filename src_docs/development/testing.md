@@ -9,15 +9,15 @@
 
 ## Test files
 
-| File | Coverage area |
-|---|---|
-| `test_char.py` | `uicu.char` — character properties, script detection |
-| `test_collate.py` | `uicu.collate` — locale-aware sorting and comparison |
-| `test_format.py` | `uicu.format` — date/time formatting |
-| `test_locale.py` | `uicu.locale` — locale creation and introspection |
-| `test_package.py` | Package-level sanity checks (version, imports) |
-| `test_segment.py` | `uicu.segment` — grapheme, word, sentence, line segmentation |
-| `test_translit.py` | `uicu.translit` — script conversion, normalization |
+| File               | Coverage area                                                |
+| ------------------ | ------------------------------------------------------------ |
+| `test_char.py`     | `uicu.char` — character properties, script detection         |
+| `test_collate.py`  | `uicu.collate` — locale-aware sorting and comparison         |
+| `test_format.py`   | `uicu.format` — date/time formatting                         |
+| `test_locale.py`   | `uicu.locale` — locale creation and introspection            |
+| `test_package.py`  | Package-level sanity checks (version, imports)               |
+| `test_segment.py`  | `uicu.segment` — grapheme, word, sentence, line segmentation |
+| `test_translit.py` | `uicu.translit` — script conversion, normalization           |
 
 ## Writing tests
 

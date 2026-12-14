@@ -43,35 +43,35 @@ def ensure_locale(locale: str | Locale) -> Locale:
 @lru_cache(maxsize=128)
 def _get_cached_collator(locale_id: str, strength: int, numeric: bool, case_level: bool) -> icu.Collator:
     """Cache expensive ICU collator creation.
-    
+
     Args:
         locale_id: Locale identifier string
         strength: ICU collation strength constant
         numeric: Whether to use numeric collation
         case_level: Whether to use case level
-        
+
     Returns:
         Cached ICU Collator instance
     """
     collator = icu.Collator.createInstance(icu.Locale(locale_id))
     collator.setStrength(strength)
-    
+
     if numeric:
         collator.setAttribute(icu.UCollAttribute.NUMERIC_COLLATION, icu.UCollAttributeValue.ON)
-    
+
     if case_level:
         collator.setAttribute(icu.UCollAttribute.CASE_LEVEL, icu.UCollAttributeValue.ON)
-    
+
     return collator
 
 
 @lru_cache(maxsize=64)
 def _get_cached_transliterator(transform_id: str) -> icu.Transliterator:
     """Cache expensive ICU transliterator creation.
-    
+
     Args:
         transform_id: Transliterator ID string
-        
+
     Returns:
         Cached ICU Transliterator instance
     """
@@ -81,16 +81,16 @@ def _get_cached_transliterator(transform_id: str) -> icu.Transliterator:
 @lru_cache(maxsize=64)
 def _get_cached_break_iterator(locale_id: str, iterator_type: str) -> icu.BreakIterator:
     """Cache expensive ICU break iterator creation.
-    
+
     Args:
         locale_id: Locale identifier string
         iterator_type: Type of break iterator (word, sentence, etc.)
-        
+
     Returns:
         Cached ICU BreakIterator instance
     """
     locale = icu.Locale(locale_id)
-    
+
     if iterator_type == "grapheme":
         return icu.BreakIterator.createCharacterInstance(locale)
     elif iterator_type == "word":

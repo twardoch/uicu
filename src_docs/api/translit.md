@@ -359,9 +359,9 @@ for lang, text in multilingual:
 
 1. **Reuse Transliterators**: Creating transliterators is expensive. Create once and reuse.
 
-2. **Batch Processing**: Process multiple strings with the same transliterator.
+1. **Batch Processing**: Process multiple strings with the same transliterator.
 
-3. **Choose Appropriate Transforms**: Some transforms are more expensive than others.
+1. **Choose Appropriate Transforms**: Some transforms are more expensive than others.
 
 ```python
 import time

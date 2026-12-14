@@ -9,7 +9,9 @@ Unicode is a universal character encoding standard that assigns a unique number 
 ### Key Concepts
 
 #### Code Points
+
 A code point is a unique number assigned to each character:
+
 - Written as `U+XXXX` (e.g., `U+0041` for 'A')
 - Range from `U+0000` to `U+10FFFF`
 - Over 140,000 characters defined
@@ -25,6 +27,7 @@ print(f"Name: {char.name}")  # LATIN CAPITAL LETTER A
 ```
 
 #### Code Units vs. Code Points
+
 - **Code Point**: The Unicode number for a character
 - **Code Unit**: How it's stored in a specific encoding (UTF-8, UTF-16)
 
@@ -38,6 +41,7 @@ print(f"UTF-16 code units: {len(text.encode('utf-16-le'))//2}")  # 2 units
 ```
 
 #### Grapheme Clusters
+
 A grapheme cluster is what users perceive as a single character:
 
 ```python
@@ -57,6 +61,7 @@ print(f"Graphemes: {list(uicu.graphemes(flag))}")  # ['🇺🇸']
 Every Unicode character has multiple properties:
 
 ### General Categories
+
 Characters are classified into categories:
 
 ```python
@@ -68,6 +73,7 @@ for char in chars:
 ```
 
 Common categories:
+
 - `Lu`: Letter, uppercase
 - `Ll`: Letter, lowercase
 - `Nd`: Number, decimal digit
@@ -78,6 +84,7 @@ Common categories:
 ### Scripts and Blocks
 
 #### Scripts
+
 A script is a writing system:
 
 ```python
@@ -89,6 +96,7 @@ for text in texts:
 ```
 
 Common scripts:
+
 - `Latn`: Latin
 - `Cyrl`: Cyrillic
 - `Arab`: Arabic
@@ -96,6 +104,7 @@ Common scripts:
 - `Jpan`: Japanese
 
 #### Blocks
+
 Blocks are contiguous ranges of code points:
 
 ```python
@@ -162,6 +171,7 @@ print(f"After NFC: {nfc_composed == nfc_decomposed}")  # True
 ```
 
 Normalization forms:
+
 - **NFC**: Canonical composition (preferred for storage)
 - **NFD**: Canonical decomposition
 - **NFKC**: Compatibility composition
@@ -182,6 +192,7 @@ for text in texts:
 ```
 
 Bidirectional categories:
+
 - `L`: Left-to-right (Latin, Chinese)
 - `R`: Right-to-left (Arabic, Hebrew)
 - `AL`: Arabic letter
@@ -226,6 +237,7 @@ print(f"Graphemes: {list(uicu.graphemes(combined))}")  # ['é']
 ## Private Use Areas
 
 Unicode reserves areas for private use:
+
 - U+E000 to U+F8FF (BMP)
 - U+F0000 to U+FFFFD (Plane 15)
 - U+100000 to U+10FFFD (Plane 16)
@@ -332,10 +344,10 @@ for text, script in runs:
 ## Best Practices
 
 1. **Always consider grapheme clusters** when counting user-visible characters
-2. **Use normalization** before comparing strings
-3. **Be aware of locale differences** in case mapping
-4. **Handle surrogate pairs** properly in UTF-16 environments
-5. **Test with diverse Unicode data** including emoji and combining characters
+1. **Use normalization** before comparing strings
+1. **Be aware of locale differences** in case mapping
+1. **Handle surrogate pairs** properly in UTF-16 environments
+1. **Test with diverse Unicode data** including emoji and combining characters
 
 ## Next Steps
 

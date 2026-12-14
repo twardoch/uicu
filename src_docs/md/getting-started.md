@@ -17,7 +17,7 @@ pip install uicu
 ```
 
 !!! note "Prerequisites"
-    UICU requires Python 3.8+ and automatically installs PyICU. See the [Installation](installation.md) guide for system-specific requirements.
+UICU requires Python 3.8+ and automatically installs PyICU. See the [Installation](installation.md) guide for system-specific requirements.
 
 ## Your First UICU Program
 
@@ -36,6 +36,7 @@ print(f"Block: {char.block}")
 ```
 
 Output:
+
 ```
 Character: 🌍
 Name: EARTH GLOBE EUROPE-AFRICA
@@ -197,9 +198,9 @@ print(detect_script("こんにちは"))  # Hiragana
 Now that you've seen UICU in action, explore these areas:
 
 1. **[Installation](installation.md)** - Detailed setup for your platform
-2. **[Unicode Basics](guide/unicode-basics.md)** - Understanding Unicode fundamentals
-3. **[Character Properties](guide/character-properties.md)** - Deep dive into character analysis
-4. **[API Reference](api/index.md)** - Complete API documentation
+1. **[Unicode Basics](guide/unicode-basics.md)** - Understanding Unicode fundamentals
+1. **[Character Properties](guide/character-properties.md)** - Deep dive into character analysis
+1. **[API Reference](api/index.md)** - Complete API documentation
 
 ## Getting Help
 
@@ -208,6 +209,6 @@ Now that you've seen UICU in action, explore these areas:
 - Report issues on [GitHub](https://github.com/twardoch/uicu/issues)
 
 !!! tip "Performance Note"
-    UICU caches expensive ICU objects automatically. Your first operation might be slower, but subsequent operations will be fast.
+UICU caches expensive ICU objects automatically. Your first operation might be slower, but subsequent operations will be fast.
 
 Ready to dive deeper? Let's explore [Unicode fundamentals](guide/unicode-basics.md) next!

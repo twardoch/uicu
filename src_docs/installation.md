@@ -5,15 +5,18 @@ This guide covers all installation methods and troubleshooting tips for UICU.
 ## Requirements
 
 ### Python Version
+
 - **Minimum**: Python 3.10
 - **Recommended**: Python 3.11 or 3.12
 - **Tested on**: Python 3.10, 3.11, 3.12
 
 ### Dependencies
+
 - **PyICU** ≥ 2.11 (required)
 - **fontTools[unicode]** ≥ 4.38.0 (optional, for enhanced Unicode data)
 
 ### System Requirements
+
 - **Operating Systems**: Windows, macOS, Linux
 - **Architecture**: x86_64, ARM64
 - **Memory**: 100MB minimum
@@ -30,9 +33,10 @@ pip install uicu
 ```
 
 This will:
+
 1. Download UICU from PyPI
-2. Install PyICU (if not already installed)
-3. Optionally install fontTools for enhanced features
+1. Install PyICU (if not already installed)
+1. Optionally install fontTools for enhanced features
 
 ### Installation with uv
 
@@ -51,6 +55,7 @@ pip install "uicu[all]"
 ```
 
 This includes:
+
 - fontTools for enhanced Unicode data
 - Additional script information
 - Writing system detection
@@ -91,85 +96,99 @@ pip install dist/*.whl
 
 === "Homebrew"
 
-    ```bash
-    # Install ICU library
-    brew install icu4c
-    
-    # Install PyICU with proper linking
-    export PATH="/usr/local/opt/icu4c/bin:$PATH"
-    export PKG_CONFIG_PATH="/usr/local/opt/icu4c/lib/pkgconfig"
-    
-    # Install UICU
-    pip install uicu
-    ```
+````
+```bash
+# Install ICU library
+brew install icu4c
+
+# Install PyICU with proper linking
+export PATH="/usr/local/opt/icu4c/bin:$PATH"
+export PKG_CONFIG_PATH="/usr/local/opt/icu4c/lib/pkgconfig"
+
+# Install UICU
+pip install uicu
+```
+````
 
 === "MacPorts"
 
-    ```bash
-    # Install ICU library
-    sudo port install icu
-    
-    # Install UICU
-    pip install uicu
-    ```
+````
+```bash
+# Install ICU library
+sudo port install icu
+
+# Install UICU
+pip install uicu
+```
+````
 
 ### Linux
 
 === "Ubuntu/Debian"
 
-    ```bash
-    # Install system dependencies
-    sudo apt-get update
-    sudo apt-get install python3-dev libicu-dev
-    
-    # Install UICU
-    pip install uicu
-    ```
+````
+```bash
+# Install system dependencies
+sudo apt-get update
+sudo apt-get install python3-dev libicu-dev
+
+# Install UICU
+pip install uicu
+```
+````
 
 === "Fedora/RHEL"
 
-    ```bash
-    # Install system dependencies
-    sudo dnf install python3-devel libicu-devel
-    
-    # Install UICU
-    pip install uicu
-    ```
+````
+```bash
+# Install system dependencies
+sudo dnf install python3-devel libicu-devel
+
+# Install UICU
+pip install uicu
+```
+````
 
 === "Alpine"
 
-    ```bash
-    # Install system dependencies
-    apk add python3-dev icu-dev g++
-    
-    # Install UICU
-    pip install uicu
-    ```
+````
+```bash
+# Install system dependencies
+apk add python3-dev icu-dev g++
+
+# Install UICU
+pip install uicu
+```
+````
 
 ### Windows
 
 === "Pre-built Wheels"
 
-    ```bash
-    # PyICU provides pre-built wheels for Windows
-    pip install uicu
-    ```
+````
+```bash
+# PyICU provides pre-built wheels for Windows
+pip install uicu
+```
+````
 
 === "From Source"
 
-    ```bash
-    # Install Visual Studio Build Tools
-    # Download from: https://visualstudio.microsoft.com/downloads/
-    
-    # Install ICU library (using vcpkg)
-    vcpkg install icu
-    
-    # Set environment variables
-    set ICU_ROOT=C:\vcpkg\installed\x64-windows
-    
-    # Install UICU
-    pip install uicu
-    ```
+````
+```bash
+# Install Visual Studio Build Tools
+# Download from: https://visualstudio.microsoft.com/downloads/
+
+# Install ICU library (using vcpkg)
+vcpkg install icu
+
+# Set environment variables
+set ICU_ROOT=C:\vcpkg\installed\x64-windows
+
+# Install UICU
+pip install uicu
+```
+````
 
 ## Troubleshooting
 
@@ -180,6 +199,7 @@ pip install dist/*.whl
 **Problem**: `error: Microsoft Visual C++ 14.0 or greater is required`
 
 **Solution**: Install Visual Studio Build Tools
+
 ```bash
 # Download and install from:
 # https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022
@@ -190,6 +210,7 @@ pip install dist/*.whl
 **Problem**: `error: ICU library not found`
 
 **Solution**: Install ICU library for your platform
+
 ```bash
 # macOS
 brew install icu4c
@@ -206,6 +227,7 @@ sudo dnf install libicu-devel
 **Problem**: `ImportError: cannot import name 'Char' from 'uicu'`
 
 **Solution**: Ensure proper installation
+
 ```bash
 # Uninstall and reinstall
 pip uninstall uicu pyicu
@@ -341,17 +363,17 @@ jobs:
 After successful installation:
 
 1. **[Get Started](getting-started.md)** - Learn the basics
-2. **[API Reference](api/index.md)** - Explore the full API
-3. **[Examples](examples/index.md)** - See UICU in action
+1. **[API Reference](api/index.md)** - Explore the full API
+1. **[Examples](examples/index.md)** - See UICU in action
 
 ## Getting Help
 
 If you encounter issues:
 
 1. Check the [troubleshooting](#troubleshooting) section above
-2. Search [existing issues](https://github.com/twardoch/uicu/issues)
-3. Ask on [GitHub Discussions](https://github.com/twardoch/uicu/discussions)
-4. Report new issues with:
+1. Search [existing issues](https://github.com/twardoch/uicu/issues)
+1. Ask on [GitHub Discussions](https://github.com/twardoch/uicu/discussions)
+1. Report new issues with:
    - Python version
    - Operating system
    - Error messages

@@ -15,6 +15,7 @@ Unicode is a computing standard that assigns unique numbers (code points) to cha
 ### Key Concepts
 
 **Code Point**: A unique number assigned to each character
+
 ```python
 import uicu
 
@@ -25,6 +26,7 @@ print(f"Decimal: {char_a.code_point}")           # 65
 ```
 
 **Encoding**: How code points are stored as bytes
+
 ```python
 # UTF-8 encoding of 'A'
 text = 'A'
@@ -351,11 +353,11 @@ benchmark_char_analysis()
 Now that you understand Unicode basics:
 
 1. **[Character Properties](character-properties.md)** - Deep dive into character analysis
-2. **[Text Collation](text-collation.md)** - Unicode-aware sorting and comparison
-3. **[Text Segmentation](text-segmentation.md)** - Breaking text properly
-4. **[Locale Management](locale-management.md)** - Handling international text
+1. **[Text Collation](text-collation.md)** - Unicode-aware sorting and comparison
+1. **[Text Segmentation](text-segmentation.md)** - Breaking text properly
+1. **[Locale Management](locale-management.md)** - Handling international text
 
 !!! info "Unicode Version"
-    UICU supports Unicode 15.0, which includes over 149,000 characters from 161 scripts.
+UICU supports Unicode 15.0, which includes over 149,000 characters from 161 scripts.
 
 Ready to explore character properties in detail? Continue to [Character Properties](character-properties.md)!

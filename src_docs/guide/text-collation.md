@@ -5,6 +5,7 @@ Text collation is the process of comparing and sorting strings according to lang
 ## Understanding Collation
 
 Different languages have different sorting rules:
+
 - **English**: A < B < C... < Z
 - **Swedish**: Z < Å < Ä < Ö (at the end)
 - **German**: ö sorts with o (usually)
@@ -82,6 +83,7 @@ print(f"Mixed case: {sorted_items}")
 Strength determines how different characters are considered:
 
 ### Primary Strength
+
 Ignores case and accents:
 
 ```python
@@ -97,6 +99,7 @@ print(collator.compare('cafe', 'cage'))  # -1
 ```
 
 ### Secondary Strength
+
 Considers accents but ignores case:
 
 ```python
@@ -111,6 +114,7 @@ print(collator.compare('cafe', 'café'))  # -1
 ```
 
 ### Tertiary Strength (Default)
+
 Considers case and accents:
 
 ```python
@@ -123,6 +127,7 @@ print(collator.compare('Cafe', 'Café'))  # -1
 ```
 
 ### Quaternary Strength
+
 Also considers punctuation and whitespace:
 
 ```python

@@ -5,6 +5,7 @@ Transliteration is the process of converting text from one script to another or 
 ## Understanding Transliteration
 
 Transliteration serves many purposes:
+
 - **Script conversion**: Greek → Latin, Cyrillic → Latin
 - **Normalization**: Removing accents, case conversion
 - **Text cleanup**: Standardizing variations

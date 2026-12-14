@@ -695,11 +695,11 @@ def good_format_date(date, locale='en-US'):
 Key takeaways for using UICU effectively:
 
 1. **Performance**: Reuse objects, batch operations, use pools
-2. **Error Handling**: Graceful degradation, validate input
-3. **Internationalization**: Respect user preferences, test globally
-4. **Security**: Sanitize input, prevent homograph attacks
-5. **Testing**: Use diverse data, test edge cases
-6. **Memory**: Clean up properly, use lazy loading
-7. **Avoid Pitfalls**: Use Unicode-aware operations
+1. **Error Handling**: Graceful degradation, validate input
+1. **Internationalization**: Respect user preferences, test globally
+1. **Security**: Sanitize input, prevent homograph attacks
+1. **Testing**: Use diverse data, test edge cases
+1. **Memory**: Clean up properly, use lazy loading
+1. **Avoid Pitfalls**: Use Unicode-aware operations
 
 Following these practices will help you build robust, performant, and truly international applications with UICU.

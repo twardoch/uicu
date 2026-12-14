@@ -6,45 +6,45 @@ This section provides practical, real-world examples of using UICU in various ap
 
 <div class="grid cards" markdown>
 
--   :material-format-letter-case:{ .lg .middle } **[Character Analysis](character-analysis.md)**
+- :material-format-letter-case:{ .lg .middle } **[Character Analysis](character-analysis.md)**
 
-    ---
+  ______________________________________________________________________
 
-    Explore Unicode characters, analyze text properties, and handle complex scripts
+  Explore Unicode characters, analyze text properties, and handle complex scripts
 
-    [:octicons-arrow-right-24: View examples](character-analysis.md)
+  [:octicons-arrow-right-24: View examples](character-analysis.md)
 
--   :material-sort-alphabetical-ascending:{ .lg .middle } **[Multilingual Sorting](multilingual-sorting.md)**
+- :material-sort-alphabetical-ascending:{ .lg .middle } **[Multilingual Sorting](multilingual-sorting.md)**
 
-    ---
+  ______________________________________________________________________
 
-    Sort names, products, and data according to different cultural conventions
+  Sort names, products, and data according to different cultural conventions
 
-    [:octicons-arrow-right-24: View examples](multilingual-sorting.md)
+  [:octicons-arrow-right-24: View examples](multilingual-sorting.md)
 
--   :material-text-box-outline:{ .lg .middle } **[Text Processing](text-processing.md)**
+- :material-text-box-outline:{ .lg .middle } **[Text Processing](text-processing.md)**
 
-    ---
+  ______________________________________________________________________
 
-    Segment text, handle word boundaries, and process multilingual content
+  Segment text, handle word boundaries, and process multilingual content
 
-    [:octicons-arrow-right-24: View examples](text-processing.md)
+  [:octicons-arrow-right-24: View examples](text-processing.md)
 
--   :material-translate:{ .lg .middle } **[Script Conversion](script-conversion.md)**
+- :material-translate:{ .lg .middle } **[Script Conversion](script-conversion.md)**
 
-    ---
+  ______________________________________________________________________
 
-    Convert between writing systems, romanize text, and normalize content
+  Convert between writing systems, romanize text, and normalize content
 
-    [:octicons-arrow-right-24: View examples](script-conversion.md)
+  [:octicons-arrow-right-24: View examples](script-conversion.md)
 
--   :material-earth:{ .lg .middle } **[Locale-Aware Apps](locale-aware-apps.md)**
+- :material-earth:{ .lg .middle } **[Locale-Aware Apps](locale-aware-apps.md)**
 
-    ---
+  ______________________________________________________________________
 
-    Build applications that adapt to user language and regional preferences
+  Build applications that adapt to user language and regional preferences
 
-    [:octicons-arrow-right-24: View examples](locale-aware-apps.md)
+  [:octicons-arrow-right-24: View examples](locale-aware-apps.md)
 
 </div>
 
@@ -292,9 +292,9 @@ python -i example.py
 Have a great UICU example? We'd love to include it! Please:
 
 1. Ensure the example is self-contained
-2. Include clear comments explaining the purpose
-3. Test with multiple locales/scripts where relevant
-4. Submit via GitHub pull request
+1. Include clear comments explaining the purpose
+1. Test with multiple locales/scripts where relevant
+1. Submit via GitHub pull request
 
 ## Next Steps
 

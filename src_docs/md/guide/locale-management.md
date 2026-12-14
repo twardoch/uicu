@@ -506,11 +506,11 @@ benchmark_locale_operations()
 Now that you understand locale management:
 
 1. **[Text Collation](text-collation.md)** - Deep dive into locale-aware sorting
-2. **[Date-Time Formatting](date-time-formatting.md)** - Comprehensive formatting guide
-3. **[Text Segmentation](text-segmentation.md)** - Locale-aware text breaking
-4. **[API Reference](../api/locale.md)** - Complete Locale class documentation
+1. **[Date-Time Formatting](date-time-formatting.md)** - Comprehensive formatting guide
+1. **[Text Segmentation](text-segmentation.md)** - Locale-aware text breaking
+1. **[API Reference](../api/locale.md)** - Complete Locale class documentation
 
 !!! tip "Locale Caching"
-    UICU caches locale objects and their associated services (collators, formatters) for optimal performance.
+UICU caches locale objects and their associated services (collators, formatters) for optimal performance.
 
 Ready to master text sorting and comparison? Continue to [Text Collation](text-collation.md)!

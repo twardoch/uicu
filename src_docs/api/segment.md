@@ -212,11 +212,11 @@ print(f"Sentences: {processor.sentence_count(text)}")
 
 1. **Reuse Segmenters**: Creating segmenter objects is expensive. Create once and reuse.
 
-2. **Batch Processing**: Process multiple texts with the same segmenter for better performance.
+1. **Batch Processing**: Process multiple texts with the same segmenter for better performance.
 
-3. **Memory Usage**: Segmenters maintain internal state. For large-scale processing, consider pooling.
+1. **Memory Usage**: Segmenters maintain internal state. For large-scale processing, consider pooling.
 
-4. **Locale Matters**: Different locales have different segmentation rules, especially for languages without spaces.
+1. **Locale Matters**: Different locales have different segmentation rules, especially for languages without spaces.
 
 ```python
 import time

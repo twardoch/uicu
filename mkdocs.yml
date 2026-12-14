@@ -7,10 +7,8 @@ repo_url: https://github.com/twardoch/uicu
 repo_name: twardoch/uicu
 docs_dir: src_docs
 edit_uri: edit/main/src_docs/
-
 theme:
   name: material
-  custom_dir: src_docs/overrides
   language: en
   features:
     - navigation.instant
@@ -49,7 +47,6 @@ theme:
     code: Roboto Mono
   icon:
     repo: fontawesome/brands/github
-
 extra:
   version:
     provider: mike
@@ -58,10 +55,8 @@ extra:
       link: https://github.com/twardoch/uicu
     - icon: fontawesome/brands/python
       link: https://pypi.org/project/uicu/
-
 extra_css:
   - stylesheets/extra.css
-
 markdown_extensions:
   - abbr
   - admonition
@@ -99,7 +94,6 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.tilde
-
 plugins:
   - search:
       lang: en
@@ -127,48 +121,47 @@ plugins:
       type: iso_date
   - minify:
       minify_html: true
-
 nav:
   - Home:
-    - index.md
-    - getting-started.md
-    - installation.md
-    - changelog.md
+      - index.md
+      - getting-started.md
+      - installation.md
+      - changelog.md
   - User Guide:
-    - guide/index.md
-    - guide/unicode-basics.md
-    - guide/character-properties.md
-    - guide/locale-management.md
-    - guide/text-collation.md
-    - guide/text-segmentation.md
-    - guide/transliteration.md
-    - guide/date-time-formatting.md
-    - guide/best-practices.md
+      - guide/index.md
+      - guide/unicode-basics.md
+      - guide/character-properties.md
+      - guide/locale-management.md
+      - guide/text-collation.md
+      - guide/text-segmentation.md
+      - guide/transliteration.md
+      - guide/date-time-formatting.md
+      - guide/best-practices.md
   - API Reference:
-    - api/index.md
-    - api/char.md
-    - api/locale.md
-    - api/collate.md
-    - api/segment.md
-    - api/translit.md
-    - api/format.md
-    - api/exceptions.md
-    - api/utils.md
+      - api/index.md
+      - api/char.md
+      - api/locale.md
+      - api/collate.md
+      - api/segment.md
+      - api/translit.md
+      - api/format.md
+      - api/exceptions.md
+      - api/utils.md
   - Examples:
-    - examples/index.md
-    - examples/character-analysis.md
-    - examples/multilingual-sorting.md
-    - examples/text-processing.md
-    - examples/script-conversion.md
-    - examples/locale-aware-apps.md
+      - examples/index.md
+      - examples/character-analysis.md
+      - examples/multilingual-sorting.md
+      - examples/text-processing.md
+      - examples/script-conversion.md
+      - examples/locale-aware-apps.md
   - Development:
-    - development/index.md
-    - development/contributing.md
-    - development/architecture.md
-    - development/testing.md
-    - development/building.md
-    - development/releasing.md
+      - development/index.md
+      - development/contributing.md
+      - development/architecture.md
+      - development/testing.md
+      - development/building.md
+      - development/releasing.md
   - About:
-    - about/index.md
-    - about/license.md
-    - about/acknowledgments.md
+      - about/index.md
+      - about/license.md
+      - about/acknowledgments.md

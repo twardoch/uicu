@@ -5,6 +5,7 @@ Locales are at the heart of internationalization in UICU. They define language, 
 ## Understanding Locales
 
 A locale combines:
+
 - **Language**: The primary language (e.g., 'en' for English)
 - **Region**: Country or region (e.g., 'US' for United States)
 - **Script**: Writing system (e.g., 'Latn' for Latin script)
@@ -490,9 +491,9 @@ for locale_id in test_locales:
 ## Performance Considerations
 
 1. **Cache Locale objects** - They're expensive to create
-2. **Reuse service objects** - Collators, formatters, etc.
-3. **Use locale IDs directly** when possible instead of parsing
-4. **Batch operations** using the same locale
+1. **Reuse service objects** - Collators, formatters, etc.
+1. **Use locale IDs directly** when possible instead of parsing
+1. **Batch operations** using the same locale
 
 ```python
 import time

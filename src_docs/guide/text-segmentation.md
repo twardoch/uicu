@@ -5,6 +5,7 @@ Text segmentation is the process of dividing text into meaningful units like gra
 ## Understanding Text Boundaries
 
 Text segmentation is more complex than it appears:
+
 - **Graphemes**: What users see as one character (emoji families, flags)
 - **Words**: Language-dependent (no spaces in Chinese/Japanese)
 - **Sentences**: Must handle abbreviations, numbers, and punctuation
@@ -629,5 +630,5 @@ print(f"Chinese locale: {chinese_words}")
 ## Next Steps
 
 - Learn about [Transliteration](transliteration.md) for text transformation
-- Explore [Date/Time Formatting](date-time-formatting.md) 
+- Explore [Date/Time Formatting](date-time-formatting.md)
 - Review [Best Practices](best-practices.md) for text processing

@@ -4,37 +4,37 @@ Welcome to **UICU**, a Pythonic wrapper around PyICU that makes Unicode text pro
 
 <div class="grid cards" markdown>
 
--   :material-rocket-launch-outline:{ .lg .middle } **Get Started in Minutes**
+- :material-rocket-launch-outline:{ .lg .middle } **Get Started in Minutes**
 
-    ---
+  ______________________________________________________________________
 
-    Install UICU and start processing Unicode text with natural Python interfaces
+  Install UICU and start processing Unicode text with natural Python interfaces
 
-    [:octicons-arrow-right-24: Getting Started](getting-started.md)
+  [:octicons-arrow-right-24: Getting Started](getting-started.md)
 
--   :material-unicode:{ .lg .middle } **Unicode Made Simple**
+- :material-unicode:{ .lg .middle } **Unicode Made Simple**
 
-    ---
+  ______________________________________________________________________
 
-    Access comprehensive Unicode character properties, scripts, and transformations
+  Access comprehensive Unicode character properties, scripts, and transformations
 
-    [:octicons-arrow-right-24: Character Properties](guide/character-properties.md)
+  [:octicons-arrow-right-24: Character Properties](guide/character-properties.md)
 
--   :material-earth:{ .lg .middle } **Truly International**
+- :material-earth:{ .lg .middle } **Truly International**
 
-    ---
+  ______________________________________________________________________
 
-    Handle 700+ locales with culture-aware sorting, formatting, and segmentation
+  Handle 700+ locales with culture-aware sorting, formatting, and segmentation
 
-    [:octicons-arrow-right-24: Locale Management](guide/locale-management.md)
+  [:octicons-arrow-right-24: Locale Management](guide/locale-management.md)
 
--   :material-text-search:{ .lg .middle } **Smart Text Processing**
+- :material-text-search:{ .lg .middle } **Smart Text Processing**
 
-    ---
+  ______________________________________________________________________
 
-    Break text into graphemes, words, and sentences following Unicode rules
+  Break text into graphemes, words, and sentences following Unicode rules
 
-    [:octicons-arrow-right-24: Text Segmentation](guide/text-segmentation.md)
+  [:octicons-arrow-right-24: Text Segmentation](guide/text-segmentation.md)
 
 </div>
 
@@ -66,17 +66,21 @@ print(trans.transliterate('Ελληνικά'))  # 'Ellēniká'
 ## Key Features
 
 ### 🎯 Pythonic API
+
 Natural Python interfaces replace PyICU's C++-style API, making Unicode accessible to all Python developers.
 
 ### ⚡ High Performance
+
 Built on ICU's optimized C++ implementation, UICU delivers blazing-fast Unicode operations with minimal overhead.
 
 ### 🌐 Comprehensive Coverage
+
 - **700+ Locales**: Full internationalization support
 - **Unicode 15.0**: Latest standard compliance
 - **Rich APIs**: Character properties, collation, segmentation, transliteration, and more
 
 ### 🔧 Production Ready
+
 - **Type Safe**: Full type hints for better IDE support
 - **Well Tested**: Comprehensive test suite with high coverage
 - **Documented**: Clear examples and API documentation
@@ -84,6 +88,7 @@ Built on ICU's optimized C++ implementation, UICU delivers blazing-fast Unicode 
 ## Quick Examples
 
 ### Character Analysis
+
 ```python
 # Get detailed Unicode information
 char = uicu.Char('你')
@@ -94,6 +99,7 @@ print(f"Category: {char.category}")   # Lo (Letter, other)
 ```
 
 ### Locale-Sensitive Operations
+
 ```python
 # Create locale-aware services
 locale = uicu.Locale('ja-JP')
@@ -107,6 +113,7 @@ formatter = locale.get_datetime_formatter(
 ```
 
 ### Smart Sorting
+
 ```python
 # Numeric-aware sorting
 collator = uicu.Collator('en-US', numeric=True)
@@ -138,8 +145,8 @@ graph TD
 
 UICU is optimized for speed:
 
-- **Import time**: 16.9ms (target: <100ms) ✅
-- **Package size**: 96KB source (target: <100KB) ✅
+- **Import time**: 16.9ms (target: \<100ms) ✅
+- **Package size**: 96KB source (target: \<100KB) ✅
 - **Zero-copy operations** where possible
 - **Efficient caching** of expensive ICU objects
 
@@ -147,21 +154,21 @@ UICU is optimized for speed:
 
 <div class="grid cards" markdown>
 
--   :material-download:{ .lg .middle } **[Installation](installation.md)**
+- :material-download:{ .lg .middle } **[Installation](installation.md)**
 
-    Get UICU installed on your system
+  Get UICU installed on your system
 
--   :material-school:{ .lg .middle } **[User Guide](guide/index.md)**
+- :material-school:{ .lg .middle } **[User Guide](guide/index.md)**
 
-    Learn UICU's features with examples
+  Learn UICU's features with examples
 
--   :material-api:{ .lg .middle } **[API Reference](api/index.md)**
+- :material-api:{ .lg .middle } **[API Reference](api/index.md)**
 
-    Detailed API documentation
+  Detailed API documentation
 
--   :material-code-tags:{ .lg .middle } **[Examples](examples/index.md)**
+- :material-code-tags:{ .lg .middle } **[Examples](examples/index.md)**
 
-    Real-world usage examples
+  Real-world usage examples
 
 </div>
 

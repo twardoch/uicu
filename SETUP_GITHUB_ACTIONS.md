@@ -11,6 +11,7 @@ The following GitHub Actions workflow files need to be updated manually due to p
 ### 1. `.github/workflows/push.yml` - Enhanced CI Pipeline
 
 Replace the contents of `.github/workflows/push.yml` with the enhanced version that includes:
+
 - Multiplatform testing (Ubuntu, macOS, Windows)
 - ICU dependency installation per platform
 - Coverage reporting optimization
@@ -18,6 +19,7 @@ Replace the contents of `.github/workflows/push.yml` with the enhanced version t
 ### 2. `.github/workflows/release.yml` - Complete Release Pipeline
 
 Replace the contents of `.github/workflows/release.yml` with the enhanced version that includes:
+
 - Multiplatform testing before release
 - Binary artifact generation
 - PyPI publishing
@@ -168,7 +170,7 @@ jobs:
 
 ### 2. Enhanced Release Workflow
 
-```yaml
+````yaml
 name: Release
 
 on:
@@ -379,7 +381,7 @@ jobs:
             See the full changelog and commit history below.
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
+````
 
 ### 3. Binary Testing Workflow (New File)
 
@@ -531,8 +533,8 @@ jobs:
 ### 1. Update Existing Workflows
 
 1. Navigate to your repository
-2. Edit `.github/workflows/push.yml` and replace with the enhanced version above
-3. Edit `.github/workflows/release.yml` and replace with the enhanced version above
+1. Edit `.github/workflows/push.yml` and replace with the enhanced version above
+1. Edit `.github/workflows/release.yml` and replace with the enhanced version above
 
 ### 2. Add New Workflow
 
@@ -541,19 +543,19 @@ jobs:
 ### 3. Configure Repository Settings
 
 1. **Enable Actions**: Go to Settings → Actions → General
-2. **Allow Actions**: Set to "Allow all actions and reusable workflows"
-3. **Workflow permissions**: Set to "Read and write permissions"
+1. **Allow Actions**: Set to "Allow all actions and reusable workflows"
+1. **Workflow permissions**: Set to "Read and write permissions"
 
 ### 4. Set Up PyPI Publishing
 
 1. Create PyPI account if you don't have one
-2. Generate API token at https://pypi.org/manage/account/
-3. Add `PYPI_TOKEN` secret to your repository
+1. Generate API token at https://pypi.org/manage/account/
+1. Add `PYPI_TOKEN` secret to your repository
 
 ### 5. Test the Setup
 
 1. **Test CI**: Create a pull request to test the enhanced CI
-2. **Test Release**: Create a git tag to test the release process
+1. **Test Release**: Create a git tag to test the release process
    ```bash
    git tag v1.0.0
    git push origin v1.0.0
@@ -562,23 +564,27 @@ jobs:
 ## Features Enabled
 
 ### ✅ Multiplatform Testing
+
 - Ubuntu, macOS, Windows
 - Python 3.10, 3.11, 3.12
 - ICU dependencies per platform
 
 ### ✅ Automated Releases
+
 - Git-tag triggered releases
 - PyPI publishing
 - Binary generation
 - GitHub releases with assets
 
 ### ✅ Quality Assurance
+
 - Code formatting checks
 - Comprehensive testing
 - Binary functionality testing
 - Weekly binary validation
 
 ### ✅ Artifact Management
+
 - Python wheels and source distributions
 - Platform-specific binaries
 - Automated release notes
@@ -589,24 +595,24 @@ jobs:
 ### Common Issues
 
 1. **ICU Dependencies**: Platform-specific installation issues
-2. **Binary Building**: PyInstaller compatibility
-3. **Token Permissions**: PyPI publishing failures
-4. **Workflow Permissions**: GitHub Actions restrictions
+1. **Binary Building**: PyInstaller compatibility
+1. **Token Permissions**: PyPI publishing failures
+1. **Workflow Permissions**: GitHub Actions restrictions
 
 ### Debug Steps
 
 1. Check Actions tab for workflow runs
-2. Review job logs for specific errors
-3. Test locally with build scripts
-4. Verify repository secrets and permissions
+1. Review job logs for specific errors
+1. Test locally with build scripts
+1. Verify repository secrets and permissions
 
 ## Next Steps
 
 After setting up the workflows:
 
 1. **Test the CI**: Create a pull request to verify testing
-2. **Test Release**: Create a test tag to verify release process
-3. **Monitor**: Check Actions tab for successful runs
-4. **Iterate**: Adjust workflows based on specific needs
+1. **Test Release**: Create a test tag to verify release process
+1. **Monitor**: Check Actions tab for successful runs
+1. **Iterate**: Adjust workflows based on specific needs
 
 The complete system provides automated testing, building, and releasing with multiplatform support and comprehensive artifact generation.

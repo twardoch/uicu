@@ -3,8 +3,8 @@
 ## Checklist
 
 1. All tests pass on main.
-2. `CHANGELOG.md` has an entry for the new version.
-3. No uncommitted changes.
+1. `CHANGELOG.md` has an entry for the new version.
+1. No uncommitted changes.
 
 ## Tagging
 
@@ -19,8 +19,8 @@ The `release.yml` GitHub Actions workflow fires on `v*` tags and publishes to Py
 
 UICU follows [Semantic Versioning](https://semver.org/):
 
-| Change | Version bump |
-|---|---|
+| Change                            | Version bump              |
+| --------------------------------- | ------------------------- |
 | Backwards-incompatible API change | major (`1.0.0` → `2.0.0`) |
-| New public API added | minor (`1.0.0` → `1.1.0`) |
-| Bug fix, no API change | patch (`1.0.0` → `1.0.1`) |
+| New public API added              | minor (`1.0.0` → `1.1.0`) |
+| Bug fix, no API change            | patch (`1.0.0` → `1.0.1`) |

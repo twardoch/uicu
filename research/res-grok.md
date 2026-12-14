@@ -1,11 +1,13 @@
 # Specification for `uicu` Package
 
 ## 1. Introduction
+
 The `uicu` package is a Pythonic wrapper around [PyICU](https://pypi.org/project/pyicu/), which provides Python bindings for the [ICU library](https://unicode-org.github.io/icu/). The goal is to create an intuitive, well-documented, and performant API that integrates seamlessly with Python’s native Unicode handling (`str`) while exposing ICU’s rich functionality, including Unicode properties, locale handling, formatting, collation, transliteration, and text segmentation. The package may incorporate [fontTools.unicodedata](https://fonttools.readthedocs.io/en/latest/unicodedata/index.html) for specific Unicode data needs, such as writing system information, if it provides advantages over ICU.
 
 This specification outlines the package structure, API design, and implementation guidelines to assist a junior developer in building `uicu`. It includes detailed examples, performance considerations, and documentation standards.
 
 ## 2. Package Structure
+
 The `uicu` package will be organized into submodules to reflect ICU’s major components, ensuring modularity and ease of use. The proposed structure is:
 
 - `uicu/__init__.py`: Top-level imports, package metadata, and high-level convenience functions.
@@ -19,6 +21,7 @@ The `uicu` package will be organized into submodules to reflect ICU’s major co
 Each module will provide Pythonic interfaces, either as functions operating on native Python types (e.g., `str`) or as classes wrapping PyICU objects with simplified methods.
 
 ## 3. API Design Principles
+
 To ensure the API is Pythonic, natural, and performant, the following principles will guide development:
 
 - **Simplicity**: Provide high-level functions for common tasks (e.g., `uicu.format_date()` instead of multiple PyICU steps).
@@ -31,9 +34,11 @@ To ensure the API is Pythonic, natural, and performant, the following principles
 ## 4. Detailed API Specification
 
 ### 4.1. `uicu.unicode`
+
 This module handles Unicode character properties and string operations, leveraging ICU’s `uchar` module and `UnicodeString` class.
 
 #### Functions
+
 - `normalize(text: str, form: str = 'NFC') -> str`
   - Normalizes a string using ICU’s Normalizer2.
   - Parameters:
@@ -61,6 +66,7 @@ This module handles Unicode character properties and string operations, leveragi
     ```
 
 #### Classes
+
 - `UnicodeString`
   - Wraps `icu.UnicodeString` for advanced string operations.
   - Methods:
@@ -75,9 +81,11 @@ This module handles Unicode character properties and string operations, leveragi
     ```
 
 ### 4.2. `uicu.locale`
+
 This module provides locale handling, wrapping `icu.Locale`.
 
 #### Classes
+
 - `Locale`
   - Wraps `icu.Locale` with Pythonic properties.
   - Properties:
@@ -93,6 +101,7 @@ This module provides locale handling, wrapping `icu.Locale`.
     ```
 
 #### Context Manager
+
 - `set_locale(locale: str)`
   - Temporarily sets the default locale for ICU operations.
   - Example:
@@ -102,9 +111,11 @@ This module provides locale handling, wrapping `icu.Locale`.
     ```
 
 ### 4.3. `uicu.format`
+
 This module handles formatting and parsing for dates, numbers, and messages.
 
 #### Classes
+
 - `DateFormatter`
   - Wraps `icu.DateFormat` for date and time formatting.
   - Methods:
@@ -127,6 +138,7 @@ This module handles formatting and parsing for dates, numbers, and messages.
     ```
 
 #### Functions
+
 - `format_date(dt: datetime, locale: str = None, pattern: str = None) -> str`
   - Convenience function for date formatting.
   - Example:
@@ -135,9 +147,11 @@ This module handles formatting and parsing for dates, numbers, and messages.
     ```
 
 ### 4 U.4. `uicu.collation`
+
 This module provides locale-aware string comparison and sorting.
 
 #### Functions
+
 - `sorted(strings: List[str], locale: str = None) -> List[str]`
   - Sorts strings using ICU’s collation rules.
   - Example:
@@ -147,6 +161,7 @@ This module provides locale-aware string comparison and sorting.
     ```
 
 #### Classes
+
 - `Collator`
   - Wraps `icu.Collator` for custom collation.
   - Methods:
@@ -159,9 +174,11 @@ This module provides locale-aware string comparison and sorting.
     ```
 
 ### 4.5. `uicu.transliterate`
+
 This module handles transliteration.
 
 #### Functions
+
 - `transliterate(text: str, transform: str) -> str`
   - Transliterates text using ICU’s transliteration rules.
   - Example:
@@ -170,9 +187,11 @@ This module handles transliteration.
     ```
 
 ### 4.6. `uicu.breakiter`
+
 This module provides text segmentation.
 
 #### Classes
+
 - `BreakIterator`
   - Wraps `icu.BreakIterator` for word, sentence, or line breaking.
   - Methods:
@@ -185,18 +204,22 @@ This module provides text segmentation.
     ```
 
 ## 5. Integration with fontTools.unicodedata
+
 The `uicu.unicode` module will include an optional parameter to use fontTools.unicodedata for character properties if specified (e.g., `use_fonttools=True`). This allows flexibility for users who prefer fontTools’ data, particularly for writing system information like `script` or `block`. For example:
+
 ```python
 category = uicu.get_category('A', use_fonttools=True)  # Uses fontTools.unicodedata
 ```
 
 ## 6. Performance Considerations
+
 - **Minimize Overhead**: Wrapper functions should call PyICU methods directly, avoiding multiple layers of abstraction.
 - **Caching**: Cache frequently used objects (e.g., `Normalizer2` instances) to reduce initialization costs.
 - **Native Types**: Use Python `str` for inputs and outputs where possible to avoid conversion overhead.
 - **Profiling**: Test performance against PyICU to ensure minimal slowdown, using tools like `cProfile`.
 
 ## 7. Documentation Standards
+
 - **Docstrings**: Follow Google Python Style Guide for docstrings, including Args, Returns, and Examples.
 - **Type Hints**: Use type hints for all functions and methods (e.g., `str`, `List[str]`).
 - **Examples**: Include practical examples in docstrings and a separate `examples/` directory.
@@ -204,6 +227,7 @@ category = uicu.get_category('A', use_fonttools=True)  # Uses fontTools.unicoded
 - **References**: Link to ICU documentation for advanced details.
 
 ## 8. Implementation Guidelines
+
 - **Dependencies**: Require `PyICU>=2.8` and optionally `fonttools[unicodedata]>=4.38.0`.
 - **Testing**: Use `pytest` with unit tests covering all functions and edge cases.
 - **Error Handling**: Convert ICU error codes to Python exceptions with descriptive messages.
@@ -211,6 +235,7 @@ category = uicu.get_category('A', use_fonttools=True)  # Uses fontTools.unicoded
 - **Versioning**: Follow Semantic Versioning (e.g., `0.1.0` for initial release).
 
 ## 9. Example Usage
+
 ```python
 import uicu
 from datetime import datetime
@@ -234,10 +259,11 @@ category = uicu.get_category('A')  # Returns 'Lu'
 ```
 
 ## 10. Next Steps
+
 1. **Prototype**: Implement core modules (`unicode`, `locale`, `format`) with basic functionality.
-2. **Testing**: Write unit tests to verify correctness against PyICU.
-3. **Documentation**: Generate initial Sphinx documentation with examples.
-4. **Performance Testing**: Profile key functions to ensure minimal overhead.
-5. **Community Feedback**: Release a beta version on [PyPI](https://pypi.org/) and gather feedback.
+1. **Testing**: Write unit tests to verify correctness against PyICU.
+1. **Documentation**: Generate initial Sphinx documentation with examples.
+1. **Performance Testing**: Profile key functions to ensure minimal overhead.
+1. **Community Feedback**: Release a beta version on [PyPI](https://pypi.org/) and gather feedback.
 
 This specification provides a clear roadmap for developing `uicu`, balancing Pythonic design, performance, and comprehensive functionality.

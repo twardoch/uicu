@@ -142,43 +142,43 @@ UICU supports standard BCP 47 language tags:
 
 ### Common Locale Codes
 
-| Language | Code | Example Full Locale |
-|----------|------|-------------------|
-| English | en | en-US, en-GB |
-| Spanish | es | es-ES, es-MX |
-| French | fr | fr-FR, fr-CA |
-| German | de | de-DE, de-CH |
-| Chinese | zh | zh-CN, zh-TW |
-| Japanese | ja | ja-JP |
-| Korean | ko | ko-KR |
-| Arabic | ar | ar-SA, ar-EG |
-| Russian | ru | ru-RU |
-| Portuguese | pt | pt-BR, pt-PT |
+| Language   | Code | Example Full Locale |
+| ---------- | ---- | ------------------- |
+| English    | en   | en-US, en-GB        |
+| Spanish    | es   | es-ES, es-MX        |
+| French     | fr   | fr-FR, fr-CA        |
+| German     | de   | de-DE, de-CH        |
+| Chinese    | zh   | zh-CN, zh-TW        |
+| Japanese   | ja   | ja-JP               |
+| Korean     | ko   | ko-KR               |
+| Arabic     | ar   | ar-SA, ar-EG        |
+| Russian    | ru   | ru-RU               |
+| Portuguese | pt   | pt-BR, pt-PT        |
 
 ### Script Codes (ISO 15924)
 
-| Script | Code | Example |
-|--------|------|---------|
-| Latin | Latn | en-Latn |
-| Cyrillic | Cyrl | ru-Cyrl |
-| Arabic | Arab | ar-Arab |
-| Simplified Chinese | Hans | zh-Hans |
+| Script              | Code | Example |
+| ------------------- | ---- | ------- |
+| Latin               | Latn | en-Latn |
+| Cyrillic            | Cyrl | ru-Cyrl |
+| Arabic              | Arab | ar-Arab |
+| Simplified Chinese  | Hans | zh-Hans |
 | Traditional Chinese | Hant | zh-Hant |
-| Devanagari | Deva | hi-Deva |
+| Devanagari          | Deva | hi-Deva |
 
 ### Region Codes (ISO 3166)
 
-| Region | Code | Name |
-|--------|------|------|
-| United States | US | |
-| United Kingdom | GB | |
-| Germany | DE | |
-| France | FR | |
-| China | CN | |
-| Japan | JP | |
-| Brazil | BR | |
-| India | IN | |
-| 419 | 419 | Latin America |
+| Region         | Code | Name          |
+| -------------- | ---- | ------------- |
+| United States  | US   |               |
+| United Kingdom | GB   |               |
+| Germany        | DE   |               |
+| France         | FR   |               |
+| China          | CN   |               |
+| Japan          | JP   |               |
+| Brazil         | BR   |               |
+| India          | IN   |               |
+| 419            | 419  | Latin America |
 
 ## Advanced Usage
 
@@ -275,9 +275,9 @@ print(registry.get_writing_direction('ar-SA'))
 
 1. **Locale Caching**: Locale objects are lightweight but should still be cached when used repeatedly.
 
-2. **Factory Methods**: Services created via factory methods (get_collator, etc.) should be reused.
+1. **Factory Methods**: Services created via factory methods (get_collator, etc.) should be reused.
 
-3. **Available Locales**: The list of available locales is cached after first access.
+1. **Available Locales**: The list of available locales is cached after first access.
 
 ## Error Handling
 

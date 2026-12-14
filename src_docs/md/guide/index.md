@@ -13,33 +13,38 @@ Welcome to the UICU User Guide! This comprehensive tutorial series will teach yo
 Follow this recommended learning path for the best experience:
 
 ### 📚 Fundamentals
-1. **[Unicode Basics](unicode-basics.md)** - Essential Unicode concepts
-2. **[Character Properties](character-properties.md)** - Deep dive into character analysis
 
-### 🌍 Internationalization  
+1. **[Unicode Basics](unicode-basics.md)** - Essential Unicode concepts
+1. **[Character Properties](character-properties.md)** - Deep dive into character analysis
+
+### 🌍 Internationalization
+
 3. **[Locale Management](locale-management.md)** - Handle 700+ locales
-4. **[Text Collation](text-collation.md)** - Culture-aware sorting and comparison
+1. **[Text Collation](text-collation.md)** - Culture-aware sorting and comparison
 
 ### ✂️ Text Processing
+
 5. **[Text Segmentation](text-segmentation.md)** - Smart text boundary detection
-6. **[Transliteration](transliteration.md)** - Script conversion and transformation
+1. **[Transliteration](transliteration.md)** - Script conversion and transformation
 
 ### 🕒 Formatting
+
 7. **[Date-Time Formatting](date-time-formatting.md)** - Locale-aware temporal formatting
 
 ### 🛡️ Production Ready
+
 8. **[Best Practices](best-practices.md)** - Guidelines for production use
 
 ## Quick Reference
 
-| Topic | Key Classes | Use Cases |
-|-------|-------------|-----------|
-| Character Analysis | `Char` | Input validation, text analysis |
-| Locale Support | `Locale` | Internationalization, localization |
-| Text Sorting | `Collator` | Search, sorting, comparison |
-| Text Breaking | `BreakIterator` | Word wrap, sentence detection |
-| Script Conversion | `Transliterator` | Romanization, script conversion |
-| Date/Time | `DateFormatter` | Localized date/time display |
+| Topic              | Key Classes      | Use Cases                          |
+| ------------------ | ---------------- | ---------------------------------- |
+| Character Analysis | `Char`           | Input validation, text analysis    |
+| Locale Support     | `Locale`         | Internationalization, localization |
+| Text Sorting       | `Collator`       | Search, sorting, comparison        |
+| Text Breaking      | `BreakIterator`  | Word wrap, sentence detection      |
+| Script Conversion  | `Transliterator` | Romanization, script conversion    |
+| Date/Time          | `DateFormatter`  | Localized date/time display        |
 
 ## Code Examples
 
